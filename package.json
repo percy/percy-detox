@@ -1,6 +1,6 @@
 {
   "name": "@percy/detox",
-  "version": "1.0.0",
+  "version": "1.0.1-beta.0",
   "description": "Percy visual testing SDK for Detox (React Native E2E)",
   "license": "MIT",
   "author": "Perceptual Inc.",
@@ -63,8 +63,7 @@
     "directory": "types"
   },
   "publishConfig": {
-    "access": "public",
-    "tag": "latest"
+    "access": "public"
   },
   "bugs": {
     "url": "https://github.com/percy/percy-detox/issues"
